@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MaxTech - Página Inicial</title>
+
+<style>
+
+/* RESET */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    background:#f2f2f2;
+}
+
+/* TOPO */
+
+header{
+    background:linear-gradient(90deg,#621ae8,#003cff);
+    color:white;
+    text-align:center;
+    padding:30px;
+}
+
+header h1{
+    font-size:42px;
+}
+
+header p{
+    font-size:18px;
+    margin-top:10px;
+}
+
+/* MENU */
+
+nav{
+    margin-top:20px;
+}
+
+nav a{
+    text-decoration:none;
+    color:white;
+    background:rgba(255,255,255,0.15);
+    padding:12px 20px;
+    margin:5px;
+    border-radius:8px;
+    display:inline-block;
+    transition:0.3s;
+}
+
+nav a:hover{
+    background:white;
+    color:#621ae8;
+}
+
+/* CONTEÚDO */
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+}
+
+section{
+    background:white;
+    margin-top:25px;
+    padding:25px;
+    border-radius:12px;
+    box-shadow:0 5px 12px rgba(0,0,0,0.08);
+}
+
+h2{
+    color:#621ae8;
+    margin-bottom:15px;
+}
+
+p{
+    line-height:28px;
+}
+
+/* BOTÕES */
+
+.botoes{
+    display:flex;
+    gap:15px;
+    margin-top:20px;
+    flex-wrap:wrap;
+}
+
+.botao{
+    flex:1;
+    min-width:220px;
+    text-align:center;
+    text-decoration:none;
+    color:white;
+    padding:15px;
+    border-radius:10px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.catalogo{
+    background:linear-gradient(90deg,#8b1ae8,#4a00e0);
+}
+
+.desconto{
+    background:linear-gradient(90deg,#00c853,#00e676);
+}
+
+.botao:hover{
+    transform:translateY(-4px);
+}
+
+/* LISTA */
+
+ul{
+    padding-left:20px;
+}
+
+li{
+    margin-bottom:10px;
+}
+
+/* RODAPÉ */
+
+footer{
+    background:#333;
+    color:white;
+    text-align:center;
+    padding:18px;
+    margin-top:30px;
+}
+
+/* RESPONSIVO CELULAR 480PX */
+
+@media (max-width:480px){
+
+header{
+    padding:20px;
+}
+
+header h1{
+    font-size:28px;
+}
+
+header p{
+    font-size:15px;
+}
+
+nav a{
+    display:block;
+    margin:8px auto;
+    width:100%;
+}
+
+section{
+    padding:18px;
+}
+
+h2{
+    font-size:22px;
+}
+
+p{
+    font-size:15px;
+    line-height:24px;
+}
+
+.botoes{
+    flex-direction:column;
+}
+
+.botao{
+    width:100%;
+    min-width:100%;
+}
+
+li{
+    font-size:15px;
+}
+
+footer{
+    font-size:14px;
+    padding:15px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<h1>Lojas MaxTech</h1>
+<p>Tecnologia com qualidade e os melhores preços</p>
+
+<nav>
+<a href="contato.html">👩🏼‍💻 Central de Dúvidas</a>
+</nav>
+
+</header>
+
+<div class="container">
+
+<section>
+
+<h2>Sobre Nossa Loja</h2>
+
+<p>
+A MaxTech nasceu com a missão de oferecer tecnologia de qualidade com preços justos.
+Hoje, levamos praticidade, confiança e os melhores produtos para clientes de todo o Brasil.
+</p>
+
+<div class="botoes">
+
+<a href="novocatalogo.html" class="botao catalogo">
+Nosso Catálogo
+</a>
+
+<a href="orcamento.html" class="botao desconto">
+Solicitar Desconto
+</a>
+
+</div>
+
+</section>
+
+<section>
+
+<h2>Principais Categorias</h2>
+
+<ul>
+<li>Notebooks</li>
+<li>Smartphones</li>
+<li>Fones de Ouvido</li>
+<li>Monitores</li>
+<li>Teclados Gamer</li>
+</ul>
+
+</section>
+
+</div>
+
+<footer>
+MaxTech - Tecnologia com qualidade e confiança.
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contato - MaxTech</title>
+
+<style>
+
+/* RESET */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    background-color:#f2f2f2;
+}
+
+/* TOPO */
+
+header{
+    background:#3c1ae8;
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+
+header h1{
+    font-size:38px;
+}
+
+header p{
+    margin-top:10px;
+    font-size:18px;
+}
+
+/* SEÇÕES */
+
+section{
+    background:white;
+    width:70%;
+    margin:30px auto;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+h2{
+    color:#1a73e8;
+    margin-bottom:15px;
+}
+
+/* FORMULÁRIO */
+
+label{
+    font-weight:bold;
+    display:block;
+    margin-top:15px;
+    margin-bottom:5px;
+}
+
+input,
+textarea{
+    width:100%;
+    padding:10px;
+    border:1px solid #ccc;
+    border-radius:6px;
+    font-size:15px;
+}
+
+textarea{
+    resize:none;
+    height:120px;
+}
+
+button{
+    background:#1a73e8;
+    color:white;
+    border:none;
+    padding:12px 20px;
+    margin-top:20px;
+    border-radius:6px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+button:hover{
+    background:#0d5ec9;
+}
+
+/* LINKS */
+
+a{
+    color:#ff0000;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+/* RODAPÉ */
+
+footer{
+    background:#333;
+    color:white;
+    text-align:center;
+    padding:15px;
+    margin-top:30px;
+}
+
+/* POPUP */
+
+.popup{
+    display:none;
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,0.6);
+}
+
+.popup-content{
+    background:white;
+    width:350px;
+    padding:25px;
+    border-radius:10px;
+    text-align:center;
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+}
+
+.popup-content h3{
+    color:green;
+    margin-bottom:10px;
+}
+
+.popup-content p{
+    margin-bottom:10px;
+}
+
+/* RESPONSIVO 480PX */
+
+@media (max-width:480px){
+
+header{
+    padding:20px;
+}
+
+header h1{
+    font-size:28px;
+}
+
+header p{
+    font-size:15px;
+}
+
+section{
+    width:92%;
+    margin:15px auto;
+    padding:18px;
+}
+
+h2{
+    font-size:22px;
+}
+
+label{
+    font-size:15px;
+}
+
+input,
+textarea{
+    font-size:14px;
+    padding:10px;
+}
+
+button{
+    width:100%;
+    font-size:15px;
+}
+
+.popup-content{
+    width:90%;
+    padding:20px;
+}
+
+footer{
+    font-size:14px;
+    padding:15px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<h1>Central de Contato MaxTech</h1>
+<p>Dúvidas, suporte e atendimento especializado</p>
+
+</header>
+
+<section>
+
+<h2>Fale Conosco</h2>
+
+<form onsubmit="abrirPopup(); return false;">
+
+<label for="nome">Nome:</label>
+<input type="text" id="nome" placeholder="Digite seu nome" required>
+
+<label for="email">E-mail:</label>
+<input type="email" id="email" placeholder="Digite seu e-mail" required>
+
+<label for="assunto">Assunto:</label>
+<input type="text" id="assunto" placeholder="Ex: Dúvida sobre pedido" required>
+
+<label for="mensagem">Mensagem:</label>
+<textarea id="mensagem" placeholder="Digite sua dúvida ou solicitação" required></textarea>
+
+<button type="submit">Enviar Mensagem</button>
+
+</form>
+
+</section>
+
+<section>
+
+<h2>Outros Canais</h2>
+
+<p>📧 E-mail: suporte@maxtech.com.br</p>
+<p>👩🏼‍💻 WhatsApp: (11) 00000-0000</p>
+<p>🕒 Atendimento: Segunda a Sexta - 08h às 18h</p>
+
+</section>
+
+<section>
+
+<a href="homepage.html">⬅ Voltar para Página Inicial</a>
+
+</section>
+
+<footer>
+
+<p>MaxTech - Tecnologia com qualidade e confiança.</p>
+
+</footer>
+
+<!-- POPUP -->
+
+<div class="popup" id="popup">
+
+<div class="popup-content">
+
+<h3>Mensagem Enviada!</h3>
+
+<p>Recebemos seu contato com sucesso.</p>
+<p>Nossa equipe responderá em breve.</p>
+
+<button onclick="fecharPopup()">Fechar</button>
+
+</div>
+
+</div>
+
+<script>
+
+function abrirPopup(){
+    document.getElementById("popup").style.display = "block";
+}
+
+function fecharPopup(){
+    document.getElementById("popup").style.display = "none";
+}
+
+</script>
+
+</body>
+</html>

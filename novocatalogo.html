@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Catálogo MaxTech</title>
+
+<style>
+
+/* RESET */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    background:#f2f2f2;
+}
+
+/* TOPO */
+
+header{
+    background:linear-gradient(90deg,#8b1ae8,#002fff);
+    color:white;
+    text-align:center;
+    padding:30px;
+}
+
+header h1{
+    font-size:40px;
+    margin-bottom:10px;
+}
+
+header p{
+    font-size:18px;
+}
+
+/* CATÁLOGO */
+
+.catalogo{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:25px;
+    padding:35px;
+}
+
+/* CARD */
+
+.card{
+    background:white;
+    width:280px;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 5px 15px rgba(0,0,0,0.15);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.info{
+    padding:20px;
+    text-align:center;
+}
+
+.info h2{
+    margin:10px 0;
+    color:#1a73e8;
+    font-size:22px;
+}
+
+.info p{
+    color:#555;
+    font-size:15px;
+    line-height:24px;
+}
+
+.preco{
+    font-size:24px;
+    color:green;
+    font-weight:bold;
+    margin:12px 0;
+}
+
+button{
+    background:#1a73e8;
+    color:white;
+    border:none;
+    padding:12px 18px;
+    border-radius:8px;
+    cursor:pointer;
+    margin-top:12px;
+    font-size:15px;
+    width:100%;
+}
+
+button:hover{
+    background:#0d5ec9;
+}
+
+/* BOTÃO VOLTAR */
+
+.voltar{
+    text-align:center;
+    margin:10px 20px 30px;
+}
+
+.voltar a{
+    background:#e8581a;
+    color:white;
+    padding:14px 22px;
+    border-radius:8px;
+    text-decoration:none;
+    font-weight:bold;
+    display:inline-block;
+}
+
+.voltar a:hover{
+    background:#c7460f;
+}
+
+/* RODAPÉ */
+
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:20px;
+}
+
+/* RESPONSIVO 480PX */
+
+@media (max-width:480px){
+
+header{
+    padding:22px;
+}
+
+header h1{
+    font-size:28px;
+}
+
+header p{
+    font-size:15px;
+}
+
+.catalogo{
+    padding:15px;
+    gap:18px;
+}
+
+.card{
+    width:100%;
+}
+
+.card img{
+    height:200px;
+}
+
+.info h2{
+    font-size:20px;
+}
+
+.info p{
+    font-size:14px;
+}
+
+.preco{
+    font-size:22px;
+}
+
+button{
+    font-size:14px;
+}
+
+.voltar{
+    margin:15px;
+}
+
+.voltar a{
+    width:100%;
+    padding:14px;
+}
+
+footer{
+    font-size:14px;
+    padding:16px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<h1>Catálogo MaxTech</h1>
+<p>Os melhores produtos com ofertas imperdíveis!</p>
+
+</header>
+
+<section class="catalogo">
+
+<div class="card">
+<img src="notebook.jpg" alt="Notebook Gamer">
+<div class="info">
+<h2>Notebook Gamer</h2>
+<p>16GB RAM • SSD 512GB • RTX</p>
+<div class="preco">R$ 4.999</div>
+<button>Comprar</button>
+</div>
+</div>
+
+<div class="card">
+<img src="celular.jpg" alt="Smartphone Samsung">
+<div class="info">
+<h2>Smartphone Samsung</h2>
+<p>Câmera 108MP • 256GB</p>
+<div class="preco">R$ 2.899</div>
+<button>Comprar</button>
+</div>
+</div>
+
+<div class="card">
+<img src="fone.jpg" alt="Fone Bluetooth">
+<div class="info">
+<h2>Fone Bluetooth</h2>
+<p>Som Premium • Bateria 20h</p>
+<div class="preco">R$ 299</div>
+<button>Comprar</button>
+</div>
+</div>
+
+<div class="card">
+<img src="mouse.jpg" alt="Mouse Gamer">
+<div class="info">
+<h2>Mouse Gamer RGB</h2>
+<p>Alta precisão • LED RGB</p>
+<div class="preco">R$ 149</div>
+<button>Comprar</button>
+</div>
+</div>
+
+<div class="card">
+<img src="teclado.jpg" alt="Teclado Mecânico">
+<div class="info">
+<h2>Teclado Mecânico</h2>
+<p>Switch Blue • RGB</p>
+<div class="preco">R$ 359</div>
+<button>Comprar</button>
+</div>
+</div>
+
+<div class="card">
+<img src="monitor.jpg" alt="Monitor Gamer">
+<div class="info">
+<h2>Monitor Gamer</h2>
+<p>144Hz • Full HD</p>
+<div class="preco">R$ 1.299</div>
+<button>Comprar</button>
+</div>
+</div>
+
+</section>
+
+<div class="voltar">
+<a href="homepage.html">⬅ Voltar para Página Inicial</a>
+</div>
+
+<footer>
+<p>MaxTech - Tecnologia com qualidade e confiança em um único lugar!</p>
+</footer>
+
+</body>
+</html>
